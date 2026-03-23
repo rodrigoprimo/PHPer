@@ -72,7 +72,7 @@
 ## 代码质量
 - 编码风格
     - [PSR](https://www.php-fig.org/psr/)
-    - [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)
+    - [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer)
     - [Clean Code PHP](https://github.com/php-cpm/clean-code-php)
 - 单元测试
     - [PHPUnit](https://phpunit.de/)
